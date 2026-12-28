@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LERIM: homes from one kit of standard panels, Alexey Oleshchenko</title>
+<meta name="description" content="A set of standard building panels, and software that turns a plot of land into a house made of them. How I came to it, where it stands and where it leads.">
+<link rel="canonical" href="https://olesenko.ru/lerim">
+<meta property="og:title" content="LERIM: homes from one kit of standard panels">
+<meta property="og:description" content="A set of standard building panels, and software that turns a plot of land into a house made of them. How I came to it, where it stands and where it leads.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://olesenko.ru/lerim">
+<meta property="og:site_name" content="Alexey Oleshchenko">
+<meta property="og:image" content="https://olesenko.ru/img/lerim-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "LERIM: homes from one kit of standard panels", "description": "A set of standard building panels, and software that turns a plot of land into a house made of them. How I came to it, where it stands and where it leads.", "url": "https://olesenko.ru/lerim", "image": "https://olesenko.ru/img/lerim-share.jpg", "author": {"@type": "Person", "name": "Alexey Oleshchenko", "jobTitle": "Architect", "url": "https://olesenko.ru/"}}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111814);--ink:light-dark(#16211c,#eef1ec);--soft:light-dark(#56635c,#a5b1a9);--line:light-dark(#d9dfda,#2c3831);--sun:#f4ae24;--pine:#1d3328}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit;text-underline-offset:4px}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.05;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+[hidden]{display:none!important}
+.in{max-width:1320px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.cv{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,48px);margin-top:clamp(20px,3vw,40px)}.cv h3{font-size:clamp(20px,2vw,26px);margin:0 0 14px}
+@media(max-width:760px){.cv{grid-template-columns:minmax(0,1fr)}}
+
+
+.hero{position:relative;color:#16211c;background:#dfe3e5;height:min(92vh,860px);min-height:560px;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 100%}
+.hero::before{content:'';position:absolute;z-index:1;inset:0;background:radial-gradient(ellipse 75% 62% at 12% 12%,#eef0f1 30%,#eef0f1cc 60%,#eef0f100)}
+.hero .in{position:relative;z-index:2;padding-top:clamp(20px,3vw,36px)}
+.hero h1{font-size:clamp(36px,5.6vw,72px)}
+.hero p{max-width:32ch;margin-top:12px;font-size:clamp(17px,1.6vw,21px);line-height:1.4}
+nav{display:flex;gap:22px;margin-bottom:clamp(20px,3vw,40px);font-weight:500}
+nav a{padding-block:10px}
+.hero .cap{position:absolute;z-index:2;right:0;bottom:0;background:var(--sun);color:#16211c;padding:12px 18px;font-size:15px;font-weight:500}
+
+
+
+
+
+.work{padding-block:clamp(36px,5vw,72px)}
+.bar{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;margin-bottom:28px}
+.bar h2{font-size:clamp(30px,3.6vw,46px)}
+.f{display:flex;flex-wrap:wrap;gap:8px}
+.f button{font-family:inherit;font-size:16px;font-weight:500;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:0;background:none;color:inherit;cursor:pointer}
+.f button:hover{border-color:var(--ink)}
+.f button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 16px}
+@media(max-width:1080px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}}
+.yr{aspect-ratio:4/3;background:var(--sun);color:#16211c;display:flex;align-items:flex-end;padding:12px 14px;font-size:clamp(38px,5vw,68px);font-weight:700;line-height:.9;letter-spacing:-.04em}
+.card{text-decoration:none;display:block}
+.card div{aspect-ratio:4/3;overflow:hidden;background:var(--line)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.03)}
+.card b{display:block;margin-top:10px;font-weight:700;line-height:1.25}
+.card i{display:inline-block;margin-top:8px;padding:3px 8px;background:var(--sun);color:#16211c;font-style:normal;font-size:14px;font-weight:500;line-height:1.35}
+.card span{display:block;color:var(--soft);font-size:15px;line-height:1.35;margin-top:3px}
+
+
+.about{background:var(--pine);color:#eef1ec;padding-block:clamp(44px,6vw,88px)}
+.about .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(32px,6vw,96px)}
+.about h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:22px}
+.about p+p{margin-top:16px}.about p{max-width:62ch}
+.path{margin:0;display:grid;align-content:start}
+.path div{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid #ffffff38}
+.path dt{color:var(--sun);font-weight:700}.path dd{margin:0}
+.mail{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px;font-weight:700}
+.mail a{padding-block:10px}
+@media(max-width:800px){.about .in{grid-template-columns:minmax(0,1fr)}}
+
+
+.top{display:flex;justify-content:space-between;gap:20px;padding-block:14px;font-weight:500}
+.top a{padding-block:10px}
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 48px;align-items:end;padding-block:clamp(16px,3vw,40px) 28px}
+.head h1{font-size:clamp(34px,5vw,64px)}
+.head p{font-size:19px;line-height:1.45}
+.lead img{width:100%;max-height:86vh;object-fit:cover}
+.lead.fit img{object-fit:contain;background:#fff}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0 28px;margin:0;padding-block:26px 8px}
+.facts div{border-top:3px solid var(--sun);padding:10px 0 20px}
+.facts dt{color:var(--soft);font-size:15px}.facts dd{margin:2px 0 0;font-weight:500;line-height:1.35}
+.sec{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px 48px;padding-block:clamp(26px,4vw,52px)}
+.sec h2{font-size:clamp(24px,2.5vw,34px)}.sec p{max-width:66ch}.sec p+p{margin-top:14px}
+.sec ul{margin:0;padding:0;list-style:none;max-width:72ch}.sec p+ul{margin-top:18px}.sec li{padding:12px 0;border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+figure{margin:0}.two img{width:100%;height:100%;object-fit:cover}
+.draw{background:#fff;padding:clamp(12px,3vw,40px);margin-top:16px;overflow-x:auto}.draw img{min-width:680px;width:100%}
+.note{color:var(--soft);font-size:15px;padding-top:10px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--line);margin-top:clamp(32px,5vw,64px);padding-block:22px 48px}
+.pn a{text-decoration:none;font-weight:700;font-size:clamp(18px,2vw,24px);line-height:1.2}.pn a+a{text-align:right}
+.pn small{display:block;color:var(--soft);font-size:15px;font-weight:400;margin-bottom:4px}
+@media(max-width:760px){.head,.sec,.two{grid-template-columns:minmax(0,1fr)}}
+.sec2{padding-block:clamp(26px,4vw,52px) 0}.sec2 h2{font-size:clamp(24px,2.5vw,34px);margin-bottom:18px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;font:inherit;color:inherit}
+.zoom img{display:block;width:100%;height:auto}.gal .zoom img{aspect-ratio:3/2;object-fit:cover}
+.gal .zoom.wide{grid-column:1/-1}.gal .zoom.wide img{aspect-ratio:16/9}.gal .zoom.tall img{object-fit:contain;background:#fff}
+.plan{background:#fff;padding:clamp(10px,2.5vw,32px)}.plan+.cap{margin-top:12px}.cap{font-weight:700}
+.plan .zoom img{width:auto;height:auto;max-width:100%;max-height:860px;margin-inline:auto}.rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 48px;margin:12px 0 28px}
+.rooms ol{margin:6px 0 0;padding-left:1.7em;columns:2;column-gap:28px;color:var(--soft);font-size:15px;line-height:1.55}.rooms .n3{padding-left:2.6em}.rooms p{font-size:15px;font-weight:500}
+.lb{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#101a15;color:#fff}
+.lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.lb .bar{display:flex;gap:8px;align-items:center;padding:8px 14px}.lb .bar span{margin-right:auto}
+.lb button{min-width:44px;min-height:44px;padding:0 14px;background:none;border:1px solid #ffffff66;color:#fff;font:inherit;cursor:pointer}
+.lb .pic{overflow:auto;display:grid;min-height:0}.lb .pic img{max-width:100%;max-height:100%;margin:auto;object-fit:contain;cursor:zoom-in}
+.lb .pic.big{display:block}.lb .pic.big img{max-width:none;max-height:none;width:max(180vw,1600px);cursor:zoom-out}
+@media(max-width:760px){.gal,.rooms{grid-template-columns:minmax(0,1fr)}}
+
+
+.head h1:focus{outline:0}
+.le .head p{max-width:44ch}
+.le .pic1 img{width:100%;background:var(--pine)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin:0;padding-block:26px 0}
+.steps div{border-top:3px solid var(--sun);padding:12px 0 20px}.steps dt{font-weight:700;font-size:21px}.steps dd{margin:6px 0 0}
+.near{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}.near{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<main id="lerim-page" class="in le">
+<div class="top"><a href="/#work">All work</a><a href="/#contact">Contact</a></div>
+<div class="head"><h1 id="lerim-h">LERIM</h1><p>My current work: a set of standard building panels, and software that turns a plot of land into a house made of them.</p></div>
+<div class="pic1"><img src="/img/lerim.svg" alt="Drawing of a small house pulled apart into floor, wall and roof panels, one wall panel highlighted"></div>
+<dl class="steps"><div><dt>Plot</dt><dd>The software gathers what is known about an address: boundaries, building rules, terrain and flood risk.</dd></div><div><dt>House</dt><dd>It suggests where the house can stand and how it can be planned, using panels from one catalogue.</dd></div><div><dt>Panels</dt><dd>It splits the house into parts, counts the materials and prepares drawings for the factory and the site.</dd></div></dl>
+<section class="sec"><h2>How I came to it</h2><div>
+<p>I have designed timber buildings for about twenty years, and for much of that time I also ran the factory work and the assembly. When we moved assembly to mobile cranes, the crews became smaller and got more done in a shift. When a café was made 1,800 km away, it still went up in three weeks. Each time the gain came from decisions made before anyone reached the site.</p>
+<p>Yet most small builders still start every house from zero. They work out by hand what the plot allows, order a new design and wait for drawings. A factory could make the walls, but splitting one small house into panels costs too much, so it is built by hand.</p></div></section>
+<section class="sec"><h2>Why it matters</h2><div>
+<p>In the United States, labour productivity in construction <a href="https://www.richmondfed.org/publications/research/economic_brief/2025/eb_25-31" target="_blank" rel="noopener">fell by more than 30 percent between 1970 and 2020</a>, while the wider economy roughly doubled its own. Homes are in short supply, and so are the people who build them. LERIM is meant for the small companies that cannot develop tools like this for themselves.</p></div></section>
+<section class="sec"><h2>Where it stands</h2><div><ul>
+<li>A web prototype goes from a plot to a floor plan and panels. It is still in development and not on sale.</li>
+<li>The first standard wall panel is designed and has a full set of shop drawings, December 2026.</li>
+<li>Next is a check of the structural calculations by an engineer licensed in the United States. Local architects and engineers will review and sign every project there.</li></ul></div></section>
+<section class="sec"><h2>Where it leads</h2><div>
+<p>My long-term aim is building with robots. A robot cannot work on an ordinary site, because every house is put together differently. Once the parts and joints are standard and described as data, machines can assemble panels and houses, and later help to look after them. The owner will know how to repair the building, take it apart and use its materials again.</p>
+<p>This part is an idea so far. The panels and the software come first, because nothing else works without them.</p></div></section>
+<section class="sec2"><h2>Projects that led here</h2><div class="grid near" id="near"><a class="card" href="/brusnika-sales-offices"><div><img src="/img/055.jpg" alt="" loading="lazy"></div><b>Sales offices for Brusnika, 2025</b><span>One kit of structural panels for two regions, each building with its own plan</span></a><a class="card" href="/modular-guesthouse"><div><img src="/img/004.jpg" alt="" loading="lazy"></div><b>Modular guest house, 2021</b><span>Services, finishes and furniture done at the factory; first guests 24 days after installation began</span></a><a class="card" href="/park-cafe"><div><img src="/img/003.jpg" alt="" loading="lazy"></div><b>Park café, 2019</b><span>Made 1,800 km away and assembled on site in three weeks</span></a><a class="card" href="/arkhyz-shelter"><div><img src="/img/001.jpg" alt="" loading="lazy"></div><b>Mountain shelter, 2023</b><span>Every part fits in a helicopter and goes together by hand</span></a><a class="card" href="/trifonovo"><div><img src="/img/009.jpg" alt="" loading="lazy"></div><b>Trifonovo house, 2016</b><span>A house delivered as a kit, with instructions and tools</span></a><a class="card" href="/priozersky-houses"><div><img src="/img/056.jpg" alt="" loading="lazy"></div><b>Priozersky standard houses, 2026</b><span>Three house designs drawn for repeated construction</span></a></div></section>
+<div class="pn"><a href="/#work"><small>Back to</small>All work</a><a href="/#about"><small>More</small>About me</a></div>
+</main>
+</body>
+</html>
